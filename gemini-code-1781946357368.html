@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>다롱이의 포트폴리오 💜</title>
+    <!-- 구글 폰트 적용 (둥글둥글 귀여운 가비아 솔미체) -->
+    <link href="https://fonts.googleapis.com/css2?family=Gamja+Flower&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-color: #E8DFF5; /* 파스텔 연보라 메인 */
+            --point-color: #BAA1D5; /* 조금 더 진한 연보라 포인터 */
+            --bg-color: #F8F5FC; /* 부드러운 배경색 */
+            --text-color: #5A4E69; /* 부드러운 보라빛 다크 그레이 */
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 500px;
+            background: #ffffff;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(186, 161, 213, 0.2);
+            padding: 40px 20px;
+            margin: 20px;
+            text-align: center;
+            box-sizing: border-box;
+            border: 4px solid var(--main-color);
+        }
+
+        /* 프로필 섹션 */
+        .profile-emoji {
+            font-size: 60px;
+            margin-bottom: 10px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            font-family: 'Gamja Flower', cursive;
+            font-size: 2.5rem;
+            color: var(--point-color);
+            margin: 0 0 5px 0;
+        }
+
+        .job-title {
+            font-size: 0.95rem;
+            background-color: var(--main-color);
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+
+        /* 소개 글 */
+        .intro-box {
+            background-color: #FAF7FD;
+            border-radius: 20px;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-left: 5px solid var(--point-color);
+            text-align: left;
+        }
+
+        .intro-one-line {
+            font-weight: bold;
+            font-size: 1.05rem;
+            margin-bottom: 10px;
+            color: var(--point-color);
+        }
+
+        .intro-detail {
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        /* 단락 타이틀 */
+        h2 {
+            font-family: 'Gamja Flower', cursive;
+            font-size: 1.8rem;
+            color: var(--point-color);
+            margin: 25px 0 15px 0;
+            border-bottom: 2px dashed var(--main-color);
+            padding-bottom: 5px;
+        }
+
+        /* 링크 버튼 스타일 */
+        .link-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background-color: #ffffff;
+            color: var(--text-color);
+            text-decoration: none;
+            padding: 14px;
+            border-radius: 18px;
+            font-weight: bold;
+            font-size: 0.95rem;
+            border: 2px solid var(--main-color);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        .btn:hover {
+            background-color: var(--main-color);
+            transform: translateY(-2px);
+        }
+
+        /* 단가 안내 카드 */
+        .price-container {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+
+        .price-card {
+            background: #FAF7FD;
+            border: 2px dashed var(--point-color);
+            border-radius: 15px;
+            padding: 15px;
+            flex: 1;
+        }
+
+        .price-card .type {
+            font-size: 0.85rem;
+            font-weight: bold;
+            color: var(--point-color);
+            margin-bottom: 5px;
+        }
+
+        .price-card .cost {
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+
+        .price-notice {
+            font-size: 0.8rem;
+            color: #8A7E99;
+            line-height: 1.4;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: var(--point-color);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- 프로필 섹션 -->
+    <div class="profile-emoji">✨👾✨</div>
+    <h1>다롱이 Portfolio</h1>
+    <div class="job-title">🎬 편집자 & 유튜버</div>
+
+    <!-- 소개 섹션 -->
+    <div class="intro-box">
+        <div class="intro-one-line">"당신의 영상을 더 빛나고 사랑스럽게! 💜"</div>
+        <div class="intro-detail">
+            안녕하세요! 유튜버 겸 영상 편집자 다롱이입니다. 시청자의 마음을 사로잡는 꼼꼼한 가독성 자막, 쫀득한 컷 편집, 트렌디한 연출로 완벽한 영상을 만들어 드려요! 😉
+        </div>
+    </div>
+
+    <!-- 유튜브 채널 섹션 -->
+    <h2>My YouTube Channels 📺</h2>
+    <div class="link-group">
+        <a class="btn" href="https://www.youtube.com/@김가마로62" target="_blank">🍇 김가마로62 채널 구경하기</a>
+        <a class="btn" href="https://www.youtube.com/@마로마로마로-_-l" target="_blank">🔮 마로마로마로 채널 구경하기</a>
+    </div>
+
+    <!-- 편집 포트폴리오 섹션 -->
+    <h2>Editing Portfolio 📂</h2>
+    <div class="link-group">
+        <a class="btn" href="https://youtu.be/9BMuQY9iwTM" target="_blank">🎬 편집 포트폴리오 #1 보기</a>
+        <a class="btn" href="https://youtube.com/shorts/xQx9cPRVNAE?feature=share" target="_blank">⚡ 쇼츠 포트폴리오 보기</a>
+        <a class="btn" href="https://youtu.be/wVy8Eyg6Av0?si=lkXkicM6BRjPWEaY" target="_blank">🎬 편집 포트폴리오 #2 보기</a>
+    </div>
+
+    <!-- 단가 안내 섹션 -->
+    <h2>Pay & Guide 💰</h2>
+    <div class="price-container">
+        <div class="price-card">
+            <div class="type">⚡ 쇼츠 (Shorts)</div>
+            <div class="cost">12,000원 ~</div>
+        </div>
+        <div class="price-card">
+            <div class="type">🎥 롱폼 (Long-form)</div>
+            <div class="cost">25,000원 ~</div>
+        </div>
+    </div>
+    <div class="price-notice">
+        * 영상의 길이와 편집 형식(작업 난이도)에 따라<br>가격이 조정될 수 있습니다. 편하게 문의해 주세요!
+    </div>
+
+    <footer>© 다롱이. All rights reserved. 💜</footer>
+</div>
+
+</body>
+</html>
